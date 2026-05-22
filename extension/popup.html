@@ -1,0 +1,77 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      body {
+        width: 220px;
+        padding: 15px;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background-color: #f9f9f9;
+      }
+      h3 {
+        margin-top: 0;
+        color: #333;
+      }
+      input {
+        width: 90%;
+        padding: 8px;
+        margin-bottom: 5px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 13px;
+        box-sizing: border-box;
+      }
+      input:disabled {
+        background-color: #e9e9e9;
+        color: #888;
+      }
+      button {
+        width: 100%;
+        margin-top: 10px;
+        padding: 10px;
+        cursor: pointer;
+        border: none;
+        border-radius: 5px;
+        font-weight: bold;
+        font-size: 14px;
+        transition: 0.2s;
+      }
+      #startBtn {
+        background-color: #4caf50;
+        color: white;
+      }
+      #startBtn:hover {
+        background-color: #45a049;
+      }
+      #stopBtn {
+        background-color: #f44336;
+        color: white;
+        display: none;
+      }
+      #stopBtn:hover {
+        background-color: #da190b;
+      }
+      #status {
+        margin-top: 15px;
+        font-size: 12px;
+        color: #666;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>POM Bot</h3>
+
+    <input
+      type="text"
+      id="pageNameInput"
+      placeholder="Enter File Name (e.g. Dashboard)"
+    />
+
+    <button id="startBtn">Start Recording</button>
+    <button id="stopBtn">Stop Recording</button>
+    <div id="status">Ready to record.</div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
